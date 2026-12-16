@@ -4,9 +4,10 @@ These shared instructions are for the coordinator and any coding assistant worki
 
 ## Read first
 
-1. [GAME_DESIGN.md](GAME_DESIGN.md): confirmed product decisions versus proposals.
-2. [ROADMAP.md](ROADMAP.md): release milestones and quality gates.
-3. [TASKS.md](TASKS.md): current task ownership, dependencies and completion evidence.
+1. [PROJECT_STATUS.md](PROJECT_STATUS.md): the latest short handoff and verified project state.
+2. [GAME_DESIGN.md](GAME_DESIGN.md): confirmed product decisions versus proposals.
+3. [ROADMAP.md](ROADMAP.md): release milestones and quality gates.
+4. [TASKS.md](TASKS.md): current task ownership, dependencies and completion evidence.
 
 Current baseline: planning documents exist. A runnable game, backend and store builds have not been verified. The existing bundle is uninspected. Do not report planned features as implemented.
 
@@ -26,7 +27,7 @@ The owner intends to use several coding tools, with one coordinator organizing t
 
 Before assigning a task, confirm its dependencies are DONE or intentionally N/A. Record the owner, branch and intended files in TASKS.md. If a task is too large, split it into linked subtasks with the same acceptance coverage.
 
-Workers return a concise handoff containing the task ID, changed files, commit/PR, checks actually run and their results, unresolved issues and any contract change. The coordinator marks DONE only after merge and verification.
+Workers return a concise handoff containing the task ID, changed files, commit/PR, checks actually run and their results, unresolved issues and any contract change. The coordinator marks DONE only after merge and verification, and refreshes PROJECT_STATUS.md at handoff or merge boundaries.
 
 ## Keep concurrent work isolated
 
@@ -51,6 +52,8 @@ Workers return a concise handoff containing the task ID, changed files, commit/P
 - Review code and asset provenance during the initial audit. Preserve existing work until its purpose is understood.
 
 ## Scope and completion discipline
+
+Freeze version 1 feature scope when private beta starts. Put new ideas in a post-release backlog; continue fixes, tuning and store-required changes. Record the owner decision and delivery impact if feature scope is reopened.
 
 A roadmap checkbox describes future work, not a completed action or a running agent. Follow the live task and existing user authorization; do not infer a deployment or publication request merely from a release task appearing in the backlog.
 

@@ -3,13 +3,14 @@
 **Updated:** December 16, 2026 (Pacific/Honolulu)  
 **Plan:** [ROADMAP.md](ROADMAP.md)  
 **Product decisions:** [GAME_DESIGN.md](GAME_DESIGN.md)  
-**Collaboration rules:** [AGENTS.md](AGENTS.md)
+**Collaboration rules:** [AGENTS.md](AGENTS.md)  
+**Short handoff:** [PROJECT_STATUS.md](PROJECT_STATUS.md)
 
 These 28 work packages cover the proposed route from the current concept to release and early operation. All are **TODO**. No worker is assigned and no implementation is claimed. The detailed scope is provisional until the initial design decisions are made.
 
 ## How to use the board
 
-The coordinator owns status, ownership and integration updates. Workers provide evidence in their handoffs rather than editing this board concurrently.
+The coordinator owns status, ownership and integration updates, including the short PROJECT_STATUS.md handoff. Workers provide evidence in their handoffs rather than editing this board concurrently.
 
 Status sequence: **TODO → CLAIMED → IN PROGRESS → REVIEW → DONE**. Use **BLOCKED** with a reason and the next required action. Use **N/A** only for an explicitly excluded conditional feature, with the reason recorded.
 
@@ -196,7 +197,7 @@ A worker may start when every dependency is DONE or has an accepted N/A decision
 - **Suggested lane:** Simulation + product
 - **Owner / branch / PR:** Unassigned / — / —
 - **Depends on:** B07, B09, M01, M02
-- **Deliverable:** Free/paid/ad progression comparisons, selected prices and rewards, ranking-impact assessment, and tunable economy configuration.
+- **Deliverable:** A repeatable economy simulator comparing free/paid/ad scenarios at simulated days 1, 7 and 30, plus selected prices/rewards, score trajectories and tunable balance configuration. Record activity/spending assumptions; the outputs are not revenue predictions.
 - **Done when:** Reward sources and sinks reconcile, no repeatable infinite-reward exploit remains, and the intended paid advantage is explicitly documented.
 
 ### Q01 — Verify the complete release candidate
@@ -214,7 +215,7 @@ A worker may start when every dependency is DONE or has an accepted N/A decision
 - **Suggested lane:** Product + QA
 - **Owner / branch / PR:** Unassigned / — / —
 - **Depends on:** Q01, Q03, P06, P07
-- **Deliverable:** TestFlight and Google Play test builds, recruited testers, session/retention/ranking feedback and tracked fixes.
+- **Deliverable:** TestFlight and Google Play test builds, a frozen version 1 feature list, recruited testers, session/retention/ranking feedback and tracked fixes. Route new features to a post-release backlog.
 - **Done when:** Both platforms have real tester evidence; applicable Google testing and production-access requirements are satisfied, not merely assumed.
 
 ### Q03 — Prepare store listings and privacy flows

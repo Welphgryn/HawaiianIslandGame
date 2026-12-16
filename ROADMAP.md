@@ -109,6 +109,22 @@ Before broadening the launch, compare actual pilot results with the chosen targe
 
 For the first 30 days, monitor stability, lost-progress/payment reports, ranking anomalies, retention, ad/purchase performance and operating costs. Keep a small support queue and prioritize the next update from observed results.
 
+## Three controls that keep delivery on track
+
+### One current-status handoff
+
+Keep [PROJECT_STATUS.md](PROJECT_STATUS.md) short and current. The coordinator records what actually works, active task owners/branches, the last verified build and checks, blockers, and the next ready tasks. Update it at handoff or merge boundaries so every coding tool starts from the same facts.
+
+### An economy simulator before live monetization
+
+Make M03 produce a repeatable simulation harness in addition to manual balance review. Model the same starting kingdom under free play, rewarded-ad use and selected paid-boost scenarios over simulated day 1, day 7 and day 30.
+
+Report resource flows, upgrade times, AI progress, score trajectories and the effects of proposed season/reset rules. Vary activity and spending assumptions and flag runaway growth, dead ends or reward loops. These are modeled scenarios, not predictions of real retention, spending or profitability. Use real beta/pilot evidence to update the assumptions.
+
+### A version 1 feature cutoff
+
+Freeze the version 1 feature list when Q02 private beta starts. Put new feature ideas in a post-release backlog. Continue fixes, balancing and required store changes; reopen feature scope only for a release blocker or an explicit owner decision, with the delivery impact recorded. A fast-moving coding team still needs a stable finish line.
+
 ## Timing, budget and immediate next actions
 
 There is **no committed release date yet**. Engine choice, weekly availability, reuse from the bundle, artwork scope and account status are unknown. Estimate task sizes after the architecture spike and first playable; add testing windows, review turnaround and defect-fix time. More coding agents can parallelize independent work, but cannot remove these dependencies.
@@ -123,8 +139,6 @@ The next work is concrete:
 4. **P06–P07:** resolve publishing prerequisites and define the acceptance/measurement plan.
 5. Start the independent implementation lanes once their prerequisites are met.
 
-## Sources
-
 [testflight]: https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/
 [google-testing]: https://support.google.com/googleplay/android-developer/answer/14151465?hl=en-419
 [apple-review]: https://developer.apple.com/app-store/review/guidelines/
@@ -138,4 +152,4 @@ The next work is concrete:
 
 ## Change log
 
-- **2026-12-16:** Created the release roadmap, dependency-based task board and coordination instructions for work across multiple coding tools.
+- **2026-12-16:** Created the release roadmap, dependency-based task board and coordination instructions for work across multiple coding tools. Added a shared status handoff, a required economy simulation deliverable and a version 1 feature cutoff.
