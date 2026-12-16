@@ -3,7 +3,8 @@
 **Status:** Concept planning  
 **Created:** December 16, 2026  
 **Last updated:** December 16, 2026 (Pacific/Honolulu)  
-**Repository:** Welphgryn/HawaiianIslandGame
+**Repository:** Welphgryn/HawaiianIslandGame  
+**Release plan:** [ROADMAP.md](ROADMAP.md) · [Task board](TASKS.md) · [Agent instructions](AGENTS.md)
 
 ## Purpose
 
@@ -93,3 +94,5 @@ Update the relevant sections when decisions change. Keep proposals labeled until
 ### Change log
 
 - **2026-12-16:** Created the initial brief from the voice planning conversation. Recorded iOS and Android support, Utopia-inspired kingdom/resource management, PvE-only combat, an essential leaderboard, and the revenue goal with ads and/or paid advantages.
+
+- **2026-12-16:** Linked the release roadmap, task board and shared coordination instructions. Product decisions remain unchanged by those planning documents.
