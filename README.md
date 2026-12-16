@@ -1,6 +1,6 @@
 # HawaiianIslandGame
 
-A planned mobile kingdom/resource strategy game for iOS and Android, inspired by the classic Utopia experience. Players build their kingdoms, fight computer opponents and compare progress on a leaderboard.
+A planned mobile kingdom/resource strategy game for iOS and Android, inspired by the classic Utopia experience. Players start at a small hale in Hawaiʻi, grow through villages into a kingdom, then battle computer-controlled kingdoms and compare power on a leaderboard. Turn-based play is the current design direction; “Hawaiʻi at War” is a provisional title.
 
 **Status:** Concept and release planning. A runnable game build has not been verified.
 

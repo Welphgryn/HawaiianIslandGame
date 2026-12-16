@@ -21,7 +21,7 @@
 
 ## Decisions still needed
 
-The timing model, initial economy and battle rules, ranking formula, paid advantage, engine/backend, visual scope, target audience/markets, weekly capacity and spending limit remain open. See GAME_DESIGN.md and P02–P07.
+Owner direction now favors turn-based play, starting in Hawaiʻi at Small Hale, growing through village stages to Kingdom, and unlocking NPC kingdom battles at that stage. Initial power weights are civilian 1, offense 3, defense 3, and tentative elite 6. The specific turn model, remaining asset weights, progression thresholds, battle and ranking rules, paid advantage, engine/backend, final visual scope, target audience/markets, weekly capacity and spending limit remain open. Initial portrait dashboard visual direction is documented; not a playable build. See GAME_DESIGN.md and P02–P07.
 
 ## Last working build and verification
 
